@@ -1,1 +1,2 @@
 conflito mesma linha resolvido
+conflito linha diferente heitor
